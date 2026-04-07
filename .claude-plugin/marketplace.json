@@ -1,0 +1,14 @@
+{
+  "name": "claude-repo",
+  "owner": {
+    "name": "theorosen",
+    "url": "https://github.com/theorosen"
+  },
+  "plugins": [
+    {
+      "name": "bmad",
+      "source": "./plugins/bmad",
+      "description": "The complete BMAD method — agents, planning, development, testing, and creative intelligence skills"
+    }
+  ]
+}
